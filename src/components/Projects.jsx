@@ -8,7 +8,7 @@ const Projects = () => {
             description:"A business webite for hydraulic workshop in Kuwait. Feature a work gallery, spare parts showcase, feedback form, contact info, and team member cards.",
             technologies:["HTML","CSS","JavaScript"],
             github:"https://github.com/i-am-subhan-iqbal/iqbal-hydraulics",
-            live:"https://iqbalhydaulics.page.gd", 
+            live:"https://iqbalhydraulics.page.gd", 
         },
         {
             title:"Coming Soon",
